@@ -92,7 +92,7 @@ def draw_image_watermark(c: canvas.Canvas, image_path: str):
 
     # ---- Draw with transparency ----
     c.saveState()
-    c.setFillAlpha(0.15)              # subtle, readable
+    c.setFillAlpha(0.12)              # subtle, readable
     c.drawImage(
         img,
         x,
